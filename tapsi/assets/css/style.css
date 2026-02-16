@@ -1,0 +1,459 @@
+@font-face{
+    font-family: Vazirmatn;
+    src: url(./../fonts/Vazirmatn-Light.ttf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    font-family: Vazirmatn;
+}
+
+.menu #logo{
+    justify-content: end;
+    justify-items: end;
+    padding-right: 25px;
+    margin-right: 10px;
+    margin-left: 200px;
+}
+
+#logo{
+    fill: black;
+    transition: fill 0.3s ease;
+}
+
+#logo:hover path{
+    fill: #e64a18;
+}
+
+.menu{
+    padding-top: 15px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    justify-items: center;
+    list-style-type: none;
+    margin-left: 55px;
+
+}
+.container{
+    width: 100vw;
+    height: 60px;
+    background-color: #f7f8f8;
+    justify-content: space-evenly
+}
+
+.link-dnld{
+    color: white;
+    background-image: linear-gradient(to right,#ff7331,#e64a18);
+    border-radius: 18px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 7px;
+    padding-top: 7px;
+}
+
+.menu .item .link-item{
+    color: #595954;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.heroimg{
+    width: 100vw;
+    margin-top: 45px;
+    display: flex;
+    justify-items: space-evenly;
+    justify-content: space-evenly;
+}
+
+.heroimg>#hero:hover{
+    width: 510px;
+    height: 400px;
+    transition: 1s;
+}
+
+.heroimg>#hero{
+    width: 505px;
+    height: 395px;
+    border-radius: 32px;
+    margin-top: 6px;
+    margin-right: 155px;
+}
+
+h1{
+    font-size: 3rem;
+    margin-top: 65px;
+    margin-right: 85px;
+    font-weight: 900;
+}
+
+.ser-titr{
+    display: flex;
+    font-weight: bolder;
+    font-size: 2rem;
+    margin-right: 10%;
+    margin-top: 40px;
+}
+
+#img1{
+    opacity: 0.4;
+    transition: opacity 0.5s ease-in-out
+}
+#img1:hover{
+    opacity: 1;
+}
+
+#img2{
+    opacity: 0.4;
+    transition: opacity 0.5s ease-in-out
+}
+#img2:hover{
+    opacity: 1;
+}
+
+#img3{
+    opacity: 0.4;
+    transition: opacity 0.5s ease-in-out
+}
+#img3:hover{
+    opacity: 1;
+}
+
+#img4{
+    opacity: 0.4;
+    transition: opacity 0.5s ease-in-out
+}
+#img4:hover{
+    opacity: 1;
+}
+
+#img5{
+    opacity: 0.4;
+    transition: opacity 0.5s ease-in-out
+}
+#img5:hover{
+    opacity: 1;
+}
+
+#img6{
+    opacity: 0.4;
+    transition: opacity 0.5s ease-in-out
+}
+#img6:hover{
+    opacity: 1;
+}
+
+
+
+.services-card{
+    display: flex;
+    justify-items: center;
+    justify-content: space-evenly;
+    text-align: center;
+    margin-top: 45px;
+}
+
+
+
+.texts{
+    display: flex;
+    justify-items: center;
+    justify-content: space-evenly;
+    text-align: center;
+    opacity: 40%;
+    flex-direction: row;
+    size: 1rem;
+    height: 13vh;
+}
+
+#it1:hover{
+    color: #e64a18;
+}
+#it2:hover{
+    color: #e64a18;
+}
+#it3:hover{
+    color: #e64a18;
+}
+#it4:hover{
+    color: #e64a18;
+}
+#it5:hover{
+    color: #e64a18;
+}
+
+#img1{
+    height: 100px;
+    width: 100px;
+    margin-right: 20px;
+}
+#img2{
+    height: 100px;
+    width: 100px;
+}
+#img3{
+    height: 100px;
+    width: 100px;
+}
+#img4{
+    height: 100px;
+    width: 100px;
+}
+#img5{
+    height: 100px;
+    width: 100px;
+}
+#img6{
+    height: 100px;
+    width: 100px;
+    margin-left: 20px;
+}
+
+.tel{
+    width: 650px;
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-items: center;
+    padding-top: 7%;
+}
+
+#tapsiphone{
+    font-size: 2rem;
+}
+
+.phone{
+    display: flex;
+    width: 100vw;
+    height: 410px;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#p1{
+    display: flex;
+    font-size: 1.1rem;
+}
+
+.signup{
+    height: 100vh;
+    display: flex;
+    justify-content: space-evenly;
+    justify-items: center;
+    align-items: center;
+}
+
+.items{
+    display: flex;
+    align-items: center;
+    font-size: 1.2rem;
+    list-style: disc;
+}
+
+.driverman{
+    width: 510px;
+    height: 370px;
+}
+
+.titrrr{
+    font-size: 2.4rem;
+    font-weight: 900;
+    list-style-type: none;
+}
+
+.btn1{
+    color: white;
+    background-color: black;
+    font-size: 1rem;
+    padding: 12px 16px;
+    border-radius: 25px;
+}
+
+.btn1:hover{
+    background-color: #323333;
+    color: white 80%;
+}
+
+.btn2{
+    color: black; 
+    font-size: 1rem;
+}
+
+.btns{
+    display: flex;
+    margin-top: 45px;
+    justify-content: space-evenly;
+    justify-items: center;
+    align-items: center;
+    font-weight: 550;
+}
+
+#khadamat{
+    font-size: 2rem;
+}
+
+#space{
+    color: white;
+}
+
+.womanwork{
+    width: 490px;
+    height: 360px;
+}
+
+.woman{
+    height: 50vh;
+    display: flex;
+    justify-content: space-evenly;
+    justify-items: center;
+    align-items: center;
+}
+
+.mob-in-hand{
+    width: 66vw;
+    height: 50vh;
+    background-color: #f9f1ed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    padding-right: 10px;
+
+}
+#mobinh{
+    width: 30vw;
+    height: 46vh;
+    display: flex;
+    justify-content: space-evenly;
+    justify-items: start;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.mobin-hand{
+    display: flex;
+    height: 86vh;
+    width: auto;
+    justify-content: center;
+    align-items: center;
+}
+#bold{
+    font-size: 2rem;
+}
+
+.cards{
+    width: 80vw;
+    height: 80vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: row-reverse;
+    margin-right: 8%;
+}
+
+.card{
+    height: 57vh;
+    width: 40vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.card:hover{
+    box-shadow: 0px 2px 2px 2px rgba(0, 0, 0, 0.267);
+    border-radius: 10px;
+    transition: 0.4s;
+}
+
+#card1, #card2, #card3{
+    width: 320px;
+    height: 190px;
+    border-radius: 16px;
+    margin-top: 15px;
+}
+
+.infor{
+    background-color: black;
+    display: flex;
+    flex-direction: row;
+    width: 100vw;
+    height: 60vh;
+    justify-content: space-evenly;
+    align-items: baseline;
+}
+
+.details{
+    padding: 40px;
+}
+
+.tapsiii , .h3h3{
+    color: white;
+}
+
+.tapsiii:hover{
+    color: #e64a18;
+}
+
+.whitelogo{
+    width: 140px;
+    height: 30px;
+}
+
+.h5{
+    color: white;
+    font-weight: 300;
+}
+
+.last-p{
+    color: white;
+    font-weight: 100;
+    font-size: 0.7rem;
+    opacity: 0.5;
+    margin-top: 16px;
+}
+
+.last-p,.h5{
+    margin-bottom: 20px;
+}
+
+.khadamat-vizhe{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+
+.pannels{
+    display: flex;
+    height: auto;
+    justify-content: space-evenly;
+    margin: 3%;
+}
+
+#pannel1{
+    background-color: rgb(14, 14, 14);
+    color: beige;
+    padding: 10px 18px;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+#pannel1:hover{
+    background-color: #323333;
+}
+
+#pannel2{
+    color: black;
+    padding: 10px 18px;
+    font-weight: 500;
+}
+
+.namad{
+    width: 75px;
+    height: 110px;
+    background-color: white;
+    border-radius: 10px;
+}
